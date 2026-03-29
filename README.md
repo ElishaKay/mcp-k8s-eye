@@ -2,6 +2,10 @@
 
 mcp-k8s-eye is a tool that can manage kubernetes cluster and analyze workload status.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/wenhuwang-mcp-k8s-eye).
+
 ## Features
 
 ### Core Kubernetes Operations
